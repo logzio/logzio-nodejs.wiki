@@ -1,1 +1,1 @@
-Welcome to the logzio-nodejs wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the logzio-nodejs wiki!
